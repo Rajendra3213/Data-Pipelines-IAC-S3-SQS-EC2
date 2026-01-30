@@ -1,0 +1,4 @@
+aws_region  = "us-east-1"
+bucket_name = "your-video-processing-bucket-name"
+access_keys = "your access keys"
+secret_keys = "your secret keys"
